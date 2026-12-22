@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140" role="img" aria-label="Mis números">
+<style>
+text { font-family: 'IBM Plex Mono','SFMono-Regular',Consolas,Menlo,monospace; }
+.ap { animation: aparece .6s ease-out both; }
+@keyframes aparece { from {opacity:0} to {opacity:1} }
+</style>
+<g class="ap" style="animation-delay:0.00s">
+  <rect x="8.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
+  <rect x="8.0" y="8" width="164" height="6" rx="3" fill="#8ED462"/>
+  <text x="90" y="70" text-anchor="middle" fill="#8ED462" font-size="40" font-weight="700">3</text>
+  <text x="90" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">proyectos con</text>
+  <text x="90" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">datos reales</text>
+</g>
+<g class="ap" style="animation-delay:0.15s">
+  <rect x="188.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
+  <rect x="188.0" y="8" width="164" height="6" rx="3" fill="#F5E211"/>
+  <text x="270" y="70" text-anchor="middle" fill="#F5E211" font-size="40" font-weight="700">3</text>
+  <text x="270" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">tableros Power BI</text>
+  <text x="270" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">18 páginas en la web</text>
+</g>
+<g class="ap" style="animation-delay:0.30s">
+  <rect x="368.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
+  <rect x="368.0" y="8" width="164" height="6" rx="3" fill="#2BA0FF"/>
+  <text x="450" y="70" text-anchor="middle" fill="#2BA0FF" font-size="40" font-weight="700">25</text>
+  <text x="450" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">hojas de Excel</text>
+  <text x="450" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">con controles de cuadre</text>
+</g>
+<g class="ap" style="animation-delay:0.45s">
+  <rect x="548.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
+  <rect x="548.0" y="8" width="164" height="6" rx="3" fill="#FF705D"/>
+  <text x="630" y="70" text-anchor="middle" fill="#FF705D" font-size="40" font-weight="700">100+</text>
+  <text x="630" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">boletines del INEI</text>
+  <text x="630" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">unidos con Python</text>
+</g>
+<g class="ap" style="animation-delay:0.60s">
+  <rect x="728.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
+  <rect x="728.0" y="8" width="164" height="6" rx="3" fill="#F5F1E4"/>
+  <text x="810" y="70" text-anchor="middle" fill="#F5F1E4" font-size="40" font-weight="700">4</text>
+  <text x="810" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">fuentes oficiales</text>
+  <text x="810" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">SMV·INEI·BCRP·MIDAGRI</text>
+</g>
+</svg>
