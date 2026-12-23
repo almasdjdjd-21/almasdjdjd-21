@@ -5,12 +5,13 @@
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
 <a href="https://wa.me/51908582056"><img src="https://img.shields.io/badge/WhatsApp-+51_908_582_056-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="WhatsApp"/></a>
+<a href="https://almasdjdjd-21.github.io/descargas/CV_Emir_Martinez_Sanchez.pdf"><img src="https://img.shields.io/badge/CV-Descargar_PDF-FF705D?style=for-the-badge&labelColor=2C2E2A" alt="CV"/></a>
 
 </div>
 
 ## Esto soy yo :)
 
-Soy **Emir Martinez Sanchez**, administrador en proceso, con enfoque en contabilidad y finanzas.
+Soy **Emir Martinez Sanchez**. Estudié **Administración de Empresas en SENATI** (2022–2025) y trabajo como **asistente administrativo en el área de Calidad de Acuícola Chulliyachi** (Sechura, 2024–hoy), donde llevo el Kardex, consolido datos en Excel y preparo reportes para PRODUCE y OEFA.
 Analizo los estados financieros de empresas peruanas y los convierto en conclusiones claras para decidir.
 
 - 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
