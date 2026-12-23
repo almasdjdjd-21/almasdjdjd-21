@@ -5,7 +5,7 @@
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
 <a href="https://wa.me/51908582056"><img src="https://img.shields.io/badge/WhatsApp-+51_908_582_056-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="WhatsApp"/></a>
-<a href="https://almasdjdjd-21.github.io/descargas/CV_Emir_Alonso_Martinez_Sanchez.pdf"><img src="https://img.shields.io/badge/CV-Ver_CV-FF705D?style=for-the-badge&labelColor=2C2E2A" alt="CV"/></a>
+<a href="https://almasdjdjd-21.github.io/descargas/CV_Emir_Martinez_Sanchez.pdf"><img src="https://img.shields.io/badge/CV-Ver_CV-FF705D?style=for-the-badge&labelColor=2C2E2A" alt="CV"/></a>
 
 </div>
 
