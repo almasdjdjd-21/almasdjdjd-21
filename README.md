@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada.svg" width="100%" alt="Emir Martinez Sanchez · Analista financiero y de datos"/></a>
+<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v2.svg" width="100%" alt="Emir Martinez Sanchez · Analista financiero y de datos"/></a>
 
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
