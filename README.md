@@ -28,13 +28,13 @@ Analizo los estados financieros de empresas peruanas y los convierto en conclusi
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-01.png" alt="Tablero del proyecto 01"/></a>
+<a href="https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01"><img src="assets/tablero-01.png" alt="Tablero del proyecto 01"/></a>
 
 **01 · Vender más no es ganar más**<br/>
 ¿Por qué la empresa que más vende no es la que más gana? Comparé los estados financieros 2021–2025 de Alicorp, Backus y Gloria (SMV).<br/>
 **Hallazgo:** de cada sol vendido, Backus gana 39,8 céntimos y Alicorp, 3,9.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01) · [Ver código](https://github.com/almasdjdjd-21/analisis-financiero-consumo-masivo) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 <td width="50%" valign="top">
 <a href="https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-02.png" alt="Tablero del proyecto 02"/></a>
@@ -43,7 +43,7 @@ Analizo los estados financieros de empresas peruanas y los convierto en conclusi
 ¿Qué movió el precio de la canasta en cada crisis? Uní más de 100 boletines del INEI con datos del BCRP y pasé los precios a horas de trabajo.<br/>
 **Hallazgo:** la canasta pasó de 91 a 29 horas de trabajo con sueldo mínimo (1991 → 2025), pero subió 30 % entre 2019 y 2022.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver código](https://github.com/almasdjdjd-21/canasta-basica-peru) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 </tr>
 <tr>
@@ -52,9 +52,9 @@ Analizo los estados financieros de empresas peruanas y los convierto en conclusi
 
 **03 · Mango de Piura**<br/>
 ¿Cuánto mango produce Piura, en qué meses se cosecha y qué pasó con El Niño 2023? Automaticé 5 anuarios del MIDAGRI y los consulté con SQL.<br/>
-**Hallazgo:** 7 de cada 10 kilos de mango del Perú salen de Piura; en oct-dic 2023 la cosecha cayó 78 %.
+**Hallazgo:** 7 de cada 10 kilos de mango del Perú salen de Piura; en oct-dic 2023 la cosecha cayó 78 %, en coincidencia con El Niño.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZGVlZGIzZmItOGYxNS00N2M0LWFiOWEtZjgzOTI1YWFhYzQxIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZGVlZGIzZmItOGYxNS00N2M0LWFiOWEtZjgzOTI1YWFhYzQxIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver código](https://github.com/almasdjdjd-21/mango-piura) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 <td width="50%" valign="middle" align="center">
 
