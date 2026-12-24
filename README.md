@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v3.svg" width="100%" alt="Emir Martinez Sanchez · Analista financiero y de datos"/></a>
+<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v4.svg" width="100%" alt="Emir Martinez Sanchez · De la calidad a los números"/></a>
 
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
@@ -16,7 +16,7 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 - 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
 - 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP.
 - 🧮 Lo resumo en un Excel que cuadra, un tablero de Power BI y pocas líneas de conclusión.
-- 💼 Busco trabajo como **analista financiero y de datos**, remoto o híbrido.
+- 💼 Busco trabajo en **administración, contabilidad o logística**: remoto, híbrido o presencial.
 
 ## Los números
 
@@ -77,6 +77,6 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 
 <img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/SQL-FF705D?style=flat-square&labelColor=2C2E2A" alt="SQL"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Ratios-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Ratios"/> <img src="https://img.shields.io/badge/Inflación-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Inflación"/>
 
-<sub>¿Buscas un analista financiero y de datos para tu equipo? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
+<sub>¿Buscas a alguien para tu área administrativa, contable o de logística? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
 
 </div>
