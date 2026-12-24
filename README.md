@@ -59,7 +59,19 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 
 [Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Ciclo_Contable_Pyme_Enero_2026.xlsx)
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="50%" valign="top">
+<a href="https://almasdjdjd-21.github.io/proyectos/sistema-gestion/"><img src="assets/sistema-04.png" alt="Panel del sistema de gestión del proyecto 04"/></a>
+
+**04 · Sistema de gestión administrativa y operativa** · `Simulación · empresa ficticia`<br/>
+¿Cómo ordenar en un solo lugar las tareas, compras, almacén, producción y gastos de una empresa? Construí un sistema web con 8 módulos para una agroindustria de mango de Piura (ficticia): tareas con responsable, compras de la solicitud a la recepción, kárdex con stock mínimo, producción que descuenta insumos por receta y reportes en Excel o PDF.<br/>
+**Hallazgo:** la empresa ganó S/ 9 777 en el trimestre, pero usó el 103,5 % del presupuesto de gastos; solo el 66,7 % de las tareas se cerró a tiempo. 61 de 61 cifras comprobadas.<br/>
+**Para qué le sirve a una empresa:** que cada pendiente tenga dueño y fecha, y que una compra recibida se vea a la vez en almacén y en finanzas.
+
+[Abrir el sistema](https://almasdjdjd-21.github.io/proyectos/sistema-gestion/) · [Ver el código](https://github.com/almasdjdjd-21/sistema-gestion-administrativa) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="middle" align="center">
 
 **Cómo abordo un problema**
 
@@ -82,22 +94,22 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 
 | Área | Con evidencia | En desarrollo |
 |---|---|---|
-| **Administración** | Informes, gestión documentaria, organización de información, data entry *(Trabajo)* | Gestión de procesos |
-| **Operaciones** | Seguimiento de actividades, registro de operaciones *(Trabajo · 03)* | Control operativo |
-| **Logística** | Kardex básico, entradas y salidas *(03)* | Control de inventarios, registros de almacén |
+| **Administración** | Informes, gestión documentaria, organización de información, data entry *(Trabajo)*; control de tareas y vencimientos *(04)* | Gestión de procesos |
+| **Operaciones** | Seguimiento de actividades, registro de operaciones *(Trabajo · 03 · 04)*, indicadores de producción *(04)* | Control operativo |
+| **Logística** | Kardex básico, entradas y salidas *(03 · 04)*, flujo de compras y stock mínimo *(04)* | Control de inventarios, registros de almacén |
 | **Calidad** | Trazabilidad DERC, control de registros, documentación, informes para OEFA *(Trabajo)* | — |
-| **Finanzas** | Análisis financiero e indicadores *(01)*, reportes financieros y control de costos *(03)* | Presupuestos |
-| **Tecnología** | Excel *(Trabajo · 01 · 02 · 03)*, Power BI y Python *(01 · 02 · 03)* | SQL, Google Sheets, HTML y CSS |
+| **Finanzas** | Análisis financiero e indicadores *(01)*, reportes financieros y control de costos *(03)*, presupuesto vs real *(04)* | Presupuestos |
+| **Tecnología** | Excel *(Trabajo · 01 · 02 · 03)*, Power BI *(01 · 02 · 03)*, Python *(01 · 02 · 03 · 04)*, HTML, CSS y JavaScript *(04)* | SQL, Google Sheets |
 
-<sub>Trabajo = Acuícola Chulliyachi · 01, 02, 03 = mis proyectos</sub>
+<sub>Trabajo = Acuícola Chulliyachi · 01 a 04 = mis proyectos</sub>
 
 ## Mi caja de herramientas
 
-<img src="assets/herramientas-v4.svg" width="100%" alt="Excel, Power BI y Python en 3 de 3 proyectos"/>
+<img src="assets/herramientas-v5.svg" width="100%" alt="Excel y Power BI en 3 de 4 proyectos, Python en 4 de 4, HTML, CSS y JavaScript en 1 de 4"/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
+<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-EBC1FF?style=flat-square&labelColor=2C2E2A" alt="JavaScript"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
 
 <sub>¿Buscas apoyo para tu área administrativa o de operaciones? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
 
