@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v4.svg" width="100%" alt="Emir Martinez Sanchez · De la calidad a los números"/></a>
+<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v5.svg" width="100%" alt="Emir Martinez Sanchez · Del registro al informe"/></a>
 
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
@@ -11,12 +11,13 @@
 
 ## Esto soy yo :)
 
-Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyachi** y llegué a **asistente administrativo del área de Calidad**. Ahora exploro la **contabilidad, la logística y los indicadores de gestión**, para llevar orden y mejora continua a nuevas áreas.
+Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacidad analítica y orientada a resultados. Tengo casi 3 años de experiencia en el **área de Calidad de Acuícola Chulliyachi** (Sechura, Piura): empecé como practicante y llegué a **asistente administrativo**.
 
-- 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
-- 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP, y con el Plan Contable y las tasas de SUNAT.
-- 🧮 Lo resumo en un Excel que cuadra, un tablero de Power BI y pocas líneas de conclusión.
-- 💼 Busco trabajo en **administración, contabilidad o logística**: remoto, híbrido o presencial.
+- 🗂️ Elaboraba **informes de actividades acuícolas**, informes para **OEFA** y reportes de **trazabilidad DERC**.
+- 📋 Organizaba la información del área y gestionaba **documentación y registros**, con reportes en **Excel**.
+- 📊 En mis proyectos ordeno datos, los cuadro con controles y los resumo en **Excel y Power BI**.
+- 🎓 Estudios técnicos en Administración de Empresas en **SENATI** (sin finalizar).
+- 💼 Busco trabajo en **administración y operaciones**, y crecer en logística, calidad y finanzas: remoto, híbrido o presencial.
 
 ## Los números
 
@@ -57,12 +58,15 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 </td>
 <td width="50%" valign="middle" align="center">
 
-**Del dato oficial a una decisión**
+**Cómo abordo un problema**
 
-1 · Fuente oficial<br/>
-2 · Limpieza y cuadre<br/>
-3 · Análisis<br/>
-4 · Conclusión en un gráfico
+1 · Identificar el problema<br/>
+2 · Recopilar información<br/>
+3 · Organizar los datos<br/>
+4 · Analizar la situación<br/>
+5 · Diseñar soluciones<br/>
+6 · Implementar<br/>
+7 · Evaluar resultados
 
 <br/>
 
@@ -77,8 +81,8 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/SQL-FF705D?style=flat-square&labelColor=2C2E2A" alt="SQL"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Ratios-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Ratios"/> <img src="https://img.shields.io/badge/Inflación-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Inflación"/>
+<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
 
-<sub>¿Buscas a alguien para tu área administrativa, contable o de logística? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
+<sub>¿Buscas apoyo para tu área administrativa o de operaciones? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
 
 </div>
