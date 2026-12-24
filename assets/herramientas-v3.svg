@@ -5,26 +5,26 @@ text { font-family: 'IBM Plex Mono','SFMono-Regular',Consolas,Menlo,monospace; }
 @keyframes crece { from { transform: scaleX(0) } to { transform: scaleX(1) } }
 </style>
 <rect x="1" y="1" width="898" height="164" rx="16" fill="#2C2E2A" stroke="#5F625A"/>
-<text x="880" y="156" text-anchor="end" fill="#5F625A" font-size="10">en cuántos de mis 2 proyectos terminados la usé</text>
+<text x="880" y="156" text-anchor="end" fill="#5F625A" font-size="10">en cuántos de mis 3 proyectos la usé</text>
 <g>
   <text x="20" y="36" fill="#F5F1E4" font-size="15" font-weight="600">Excel</text>
-  <text x="20" y="53" fill="#5F625A" font-size="11">modelos, ratios y controles de cuadre</text>
+  <text x="20" y="53" fill="#5F625A" font-size="11">modelos, libros contables y controles</text>
   <rect x="330" y="24" width="450" height="18" rx="9" fill="#3A3C37"/>
   <rect x="330" y="24" width="450" height="18" rx="9" fill="#8ED462" class="barra" style="animation-delay:0.0s"/>
-  <text x="800" y="38" fill="#8ED462" font-size="13">2 de 2</text>
+  <text x="800" y="38" fill="#8ED462" font-size="13">3 de 3</text>
 </g>
 <g>
   <text x="20" y="80" fill="#F5F1E4" font-size="15" font-weight="600">Power BI</text>
   <text x="20" y="97" fill="#5F625A" font-size="11">tableros con medidas DAX</text>
   <rect x="330" y="68" width="450" height="18" rx="9" fill="#3A3C37"/>
-  <rect x="330" y="68" width="450" height="18" rx="9" fill="#F5E211" class="barra" style="animation-delay:0.2s"/>
-  <text x="800" y="82" fill="#F5E211" font-size="13">2 de 2</text>
+  <rect x="330" y="68" width="300" height="18" rx="9" fill="#F5E211" class="barra" style="animation-delay:0.2s"/>
+  <text x="800" y="82" fill="#F5E211" font-size="13">2 de 3</text>
 </g>
 <g>
   <text x="20" y="124" fill="#F5F1E4" font-size="15" font-weight="600">Python</text>
-  <text x="20" y="141" fill="#5F625A" font-size="11">descarga y limpieza automática</text>
+  <text x="20" y="141" fill="#5F625A" font-size="11">descarga, limpieza y asientos</text>
   <rect x="330" y="112" width="450" height="18" rx="9" fill="#3A3C37"/>
   <rect x="330" y="112" width="450" height="18" rx="9" fill="#2BA0FF" class="barra" style="animation-delay:0.4s"/>
-  <text x="800" y="126" fill="#2BA0FF" font-size="13">2 de 2</text>
+  <text x="800" y="126" fill="#2BA0FF" font-size="13">3 de 3</text>
 </g>
 </svg>

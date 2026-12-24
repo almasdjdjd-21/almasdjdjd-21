@@ -14,13 +14,13 @@
 Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyachi** y llegué a **asistente administrativo del área de Calidad**. Ahora exploro la **contabilidad, la logística y los indicadores de gestión**, para llevar orden y mejora continua a nuevas áreas.
 
 - 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
-- 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP.
+- 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP, y con el Plan Contable y las tasas de SUNAT.
 - 🧮 Lo resumo en un Excel que cuadra, un tablero de Power BI y pocas líneas de conclusión.
 - 💼 Busco trabajo en **administración, contabilidad o logística**: remoto, híbrido o presencial.
 
 ## Los números
 
-<img src="assets/numeros-v2.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable en construcción, 2 tableros, 17 hojas de Excel, 3 fuentes oficiales"/>
+<img src="assets/numeros-v3.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable con 9 de 9 controles OK, 2 tableros, 29 hojas de Excel, 5 fuentes oficiales"/>
 
 ## Proyectos
 
@@ -47,11 +47,11 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 </tr>
 <tr>
 <td width="50%" valign="top">
-**03 · Ciclo contable de una pyme** · 🚧 *En construcción*<br/>
-¿Cómo se convierten las compras, ventas, sueldos y pagos de un mes en estados financieros que cuadran? Caso de práctica con datos simulados.<br/>
-**Lo que tendrá:** asientos con el Plan Contable, libro diario, mayor, balance de comprobación, estados financieros, conciliación bancaria y cálculo del IGV.
+**03 · Ciclo contable de una pyme**<br/>
+¿Cómo se convierten las compras, ventas, sueldos y pagos de un mes en estados financieros que cuadran? Registré enero 2026 de una distribuidora (empresa ficticia): 23 operaciones, 50 asientos con el Plan Contable, Kardex, IGV, conciliación bancaria y estados financieros.<br/>
+**Hallazgo:** los 9 controles cuadran. Vendió S/ 36 867 con 12,6 % de margen bruto, pero el alza del proveedor le costó S/ 259 y el mes cerró en −S/ 229.
 
-[Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 <td width="50%" valign="middle" align="center">
 
@@ -71,7 +71,7 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 
 ## Mi caja de herramientas
 
-<img src="assets/herramientas-v2.svg" width="100%" alt="Excel, Power BI y Python en mis 2 proyectos terminados"/>
+<img src="assets/herramientas-v3.svg" width="100%" alt="Excel y Python en 3 de 3 proyectos; Power BI en 2"/>
 
 <div align="center">
 
