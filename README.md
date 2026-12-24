@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v2.svg" width="100%" alt="Emir Martinez Sanchez · Analista financiero y de datos"/></a>
+<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v3.svg" width="100%" alt="Emir Martinez Sanchez · Analista financiero y de datos"/></a>
 
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
@@ -15,13 +15,13 @@ Soy **Emir Martinez Sanchez**. Estudié **Administración de Empresas en SENATI*
 Analizo los estados financieros de empresas peruanas y los convierto en conclusiones claras para decidir.
 
 - 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
-- 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI, BCRP y MIDAGRI.
+- 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP.
 - 🧮 Lo resumo en un Excel que cuadra, un tablero de Power BI y pocas líneas de conclusión.
 - 💼 Busco trabajo como **analista financiero y de datos**, remoto o híbrido.
 
 ## Los números
 
-<img src="assets/numeros.svg" width="100%" alt="3 proyectos, 3 tableros, 25 hojas de Excel, más de 100 boletines, 4 fuentes oficiales"/>
+<img src="assets/numeros-v2.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable en construcción, 2 tableros, 17 hojas de Excel, 3 fuentes oficiales"/>
 
 ## Proyectos
 
@@ -48,13 +48,11 @@ Analizo los estados financieros de empresas peruanas y los convierto en conclusi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://app.powerbi.com/view?r=eyJrIjoiZGVlZGIzZmItOGYxNS00N2M0LWFiOWEtZjgzOTI1YWFhYzQxIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-03.png" alt="Tablero del proyecto 03"/></a>
+**03 · Ciclo contable de una pyme** · 🚧 *En construcción*<br/>
+¿Cómo se convierten las compras, ventas, sueldos y pagos de un mes en estados financieros que cuadran? Caso de práctica con datos simulados.<br/>
+**Lo que tendrá:** asientos con el Plan Contable, libro diario, mayor, balance de comprobación, estados financieros, conciliación bancaria y cálculo del IGV.
 
-**03 · Mango de Piura**<br/>
-¿Cuánto mango produce Piura, en qué meses se cosecha y qué pasó con El Niño 2023? Automaticé 5 anuarios del MIDAGRI y los consulté con SQL.<br/>
-**Hallazgo:** 7 de cada 10 kilos de mango del Perú salen de Piura; en oct-dic 2023 la cosecha cayó 78 %, en coincidencia con El Niño.
-
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZGVlZGIzZmItOGYxNS00N2M0LWFiOWEtZjgzOTI1YWFhYzQxIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 <td width="50%" valign="middle" align="center">
 
@@ -74,7 +72,7 @@ Analizo los estados financieros de empresas peruanas y los convierto en conclusi
 
 ## Mi caja de herramientas
 
-<img src="assets/herramientas.svg" width="100%" alt="Excel, Power BI y Python en 3 de 3 proyectos; SQL en 1"/>
+<img src="assets/herramientas-v2.svg" width="100%" alt="Excel, Power BI y Python en mis 2 proyectos terminados"/>
 
 <div align="center">
 
