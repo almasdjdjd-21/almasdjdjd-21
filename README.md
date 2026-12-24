@@ -30,31 +30,34 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 <td width="50%" valign="top">
 <a href="https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01"><img src="assets/tablero-01.png" alt="Tablero del proyecto 01"/></a>
 
-**01 · Vender más no es ganar más**<br/>
+**01 · Vender más no es ganar más** · `Datos reales · SMV`<br/>
 ¿Por qué la empresa que más vende no es la que más gana? Comparé los estados financieros 2021–2025 de Alicorp, Backus y Gloria (SMV).<br/>
-**Hallazgo:** de cada sol vendido, Backus gana 39,8 céntimos y Alicorp, 3,9.
+**Hallazgo:** de cada sol vendido, Backus gana 39,8 céntimos y Alicorp, 3,9.<br/>
+**Para qué le sirve a una empresa:** comparar márgenes y costos con la competencia antes de fijar precios o negociar con proveedores.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Analisis_Financiero_Consumo_Masivo.xlsx)
 </td>
 <td width="50%" valign="top">
 <a href="https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-02.png" alt="Tablero del proyecto 02"/></a>
 
-**02 · 36 años de crisis en la canasta**<br/>
+**02 · 36 años de crisis en la canasta** · `Datos reales · INEI y BCRP`<br/>
 ¿Qué movió el precio de la canasta en cada crisis? Uní más de 100 boletines del INEI con datos del BCRP y pasé los precios a horas de trabajo.<br/>
-**Hallazgo:** la canasta pasó de 91 a 29 horas de trabajo con sueldo mínimo (1991 → 2025), pero subió 30 % entre 2019 y 2022.
+**Hallazgo:** la canasta pasó de 91 a 29 horas de trabajo con sueldo mínimo (1991 → 2025), pero subió 30 % entre 2019 y 2022.<br/>
+**Para qué le sirve a una empresa:** anticipar alzas de precios de alimentos e insumos para planificar compras y presupuestos.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Linea_de_Tiempo_Economia_Peru.xlsx)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-03.png" alt="Tablero del proyecto 03"/></a>
 
-**03 · Ciclo contable de una pyme**<br/>
+**03 · Ciclo contable de una pyme** · `Simulación · empresa ficticia`<br/>
 ¿Cómo se convierten las compras, ventas, sueldos y pagos de un mes en estados financieros que cuadran? Registré enero 2026 de una distribuidora (empresa ficticia): 23 operaciones, 50 asientos con el Plan Contable, Kardex, IGV, conciliación bancaria y estados financieros.<br/>
-**Hallazgo:** los 9 controles cuadran. Vendió S/ 36 867 con 12,6 % de margen bruto, pero el alza del proveedor le costó S/ 259 y el mes cerró en −S/ 229.
+**Hallazgo:** los 9 controles cuadran. Vendió S/ 36 867 con 12,6 % de margen bruto, pero el alza del proveedor le costó S/ 259 y el mes cerró en −S/ 229.<br/>
+**Para qué le sirve a una empresa:** cerrar el mes con registros que cuadran y detectar a tiempo cuándo el costo de compra se come el margen.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Ciclo_Contable_Pyme_Enero_2026.xlsx)
 </td>
 <td width="50%" valign="middle" align="center">
 
@@ -74,6 +77,19 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 </td>
 </tr>
 </table>
+
+## Lo que sé hacer y dónde lo apliqué
+
+| Área | Con evidencia | En desarrollo |
+|---|---|---|
+| **Administración** | Informes, gestión documentaria, organización de información, data entry *(Trabajo)* | Gestión de procesos |
+| **Operaciones** | Seguimiento de actividades, registro de operaciones *(Trabajo · 03)* | Control operativo |
+| **Logística** | Kardex básico, entradas y salidas *(03)* | Control de inventarios, registros de almacén |
+| **Calidad** | Trazabilidad DERC, control de registros, documentación, informes para OEFA *(Trabajo)* | — |
+| **Finanzas** | Análisis financiero e indicadores *(01)*, reportes financieros y control de costos *(03)* | Presupuestos |
+| **Tecnología** | Excel *(Trabajo · 01 · 02 · 03)*, Power BI y Python *(01 · 02 · 03)* | SQL, Google Sheets, HTML y CSS |
+
+<sub>Trabajo = Acuícola Chulliyachi · 01, 02, 03 = mis proyectos</sub>
 
 ## Mi caja de herramientas
 
