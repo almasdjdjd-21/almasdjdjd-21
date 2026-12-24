@@ -11,8 +11,7 @@
 
 ## Esto soy yo :)
 
-Soy **Emir Martinez Sanchez**, administrador formado en **SENATI**. Empecé como practicante en **Acuícola Chulliyachi** (Sechura) y me ascendieron a **asistente administrativo del área de Calidad**. Ahí aprendí que una empresa funciona mejor cuando sus registros están en orden: llevé el Kardex, la trazabilidad y los reportes para PRODUCE y OEFA.
-Ahora quiero llevar ese orden a nuevas áreas, como la **contabilidad, la logística y los indicadores de gestión**, buscando siempre una mejor forma de hacer las cosas.
+Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyachi** y llegué a **asistente administrativo del área de Calidad**. Ahora exploro la **contabilidad, la logística y los indicadores de gestión**, para llevar orden y mejora continua a nuevas áreas.
 
 - 📊 Me interesa entender **por qué cambian los números** de una empresa y explicarlo de forma simple.
 - 🗂️ Trabajo con **datos públicos y oficiales**: SMV, INEI y BCRP.
