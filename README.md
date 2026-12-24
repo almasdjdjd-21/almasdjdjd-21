@@ -20,7 +20,7 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 
 ## Los números
 
-<img src="assets/numeros-v3.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable con 9 de 9 controles OK, 2 tableros, 29 hojas de Excel, 5 fuentes oficiales"/>
+<img src="assets/numeros-v4.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable con 9 de 9 controles OK, 3 tableros, 29 hojas de Excel, 5 fuentes oficiales"/>
 
 ## Proyectos
 
@@ -47,11 +47,13 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-03.png" alt="Tablero del proyecto 03"/></a>
+
 **03 · Ciclo contable de una pyme**<br/>
 ¿Cómo se convierten las compras, ventas, sueldos y pagos de un mes en estados financieros que cuadran? Registré enero 2026 de una distribuidora (empresa ficticia): 23 operaciones, 50 asientos con el Plan Contable, Kardex, IGV, conciliación bancaria y estados financieros.<br/>
 **Hallazgo:** los 9 controles cuadran. Vendió S/ 36 867 con 12,6 % de margen bruto, pero el alza del proveedor le costó S/ 259 y el mes cerró en −S/ 229.
 
-[Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
 </td>
 <td width="50%" valign="middle" align="center">
 
@@ -71,7 +73,7 @@ Soy **Emir Martinez Sanchez**. Empecé como practicante en **Acuícola Chulliyac
 
 ## Mi caja de herramientas
 
-<img src="assets/herramientas-v3.svg" width="100%" alt="Excel y Python en 3 de 3 proyectos; Power BI en 2"/>
+<img src="assets/herramientas-v4.svg" width="100%" alt="Excel, Power BI y Python en 3 de 3 proyectos"/>
 
 <div align="center">
 

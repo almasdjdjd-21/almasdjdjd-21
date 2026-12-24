@@ -17,8 +17,8 @@ text { font-family: 'IBM Plex Mono','SFMono-Regular',Consolas,Menlo,monospace; }
   <text x="20" y="80" fill="#F5F1E4" font-size="15" font-weight="600">Power BI</text>
   <text x="20" y="97" fill="#5F625A" font-size="11">tableros con medidas DAX</text>
   <rect x="330" y="68" width="450" height="18" rx="9" fill="#3A3C37"/>
-  <rect x="330" y="68" width="300" height="18" rx="9" fill="#F5E211" class="barra" style="animation-delay:0.2s"/>
-  <text x="800" y="82" fill="#F5E211" font-size="13">2 de 3</text>
+  <rect x="330" y="68" width="450" height="18" rx="9" fill="#F5E211" class="barra" style="animation-delay:0.2s"/>
+  <text x="800" y="82" fill="#F5E211" font-size="13">3 de 3</text>
 </g>
 <g>
   <text x="20" y="124" fill="#F5F1E4" font-size="15" font-weight="600">Python</text>

@@ -21,9 +21,9 @@ text { font-family: 'IBM Plex Mono','SFMono-Regular',Consolas,Menlo,monospace; }
 <g class="ap" style="animation-delay:0.30s">
   <rect x="368.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
   <rect x="368.0" y="8" width="164" height="6" rx="3" fill="#F5E211"/>
-  <text x="450" y="70" text-anchor="middle" fill="#F5E211" font-size="40" font-weight="700">2</text>
+  <text x="450" y="70" text-anchor="middle" fill="#F5E211" font-size="40" font-weight="700">3</text>
   <text x="450" y="96" text-anchor="middle" fill="#F5F1E4" font-size="12.5">tableros Power BI</text>
-  <text x="450" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">12 páginas en la web</text>
+  <text x="450" y="114" text-anchor="middle" fill="#5F625A" font-size="10.5">17 páginas en la web</text>
 </g>
 <g class="ap" style="animation-delay:0.45s">
   <rect x="548.0" y="8" width="164" height="124" rx="14" fill="#2C2E2A" stroke="#5F625A"/>
