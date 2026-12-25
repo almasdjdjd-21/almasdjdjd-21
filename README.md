@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v5.svg" width="100%" alt="Emir Martinez Sanchez · Del registro al informe"/></a>
+<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v6.svg" width="100%" alt="Emir Martinez Sanchez · Del registro al informe"/></a>
 
 <a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
@@ -16,7 +16,7 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 - 🗂️ Elaboraba **informes de actividades acuícolas**, informes para **OEFA** y reportes de **trazabilidad DERC**.
 - 📋 Organizaba la información del área y gestionaba **documentación y registros**, con reportes en **Excel**.
 - 📊 En mis proyectos ordeno datos, los cuadro con controles y los resumo en **Excel y Power BI**.
-- 🎓 Estudios técnicos en Administración de Empresas en **SENATI** (sin finalizar).
+- 🎓 Estudios técnicos en Administración de Empresas en **SENATI**.
 - 💼 Busco trabajo en **administración y operaciones**, y crecer en logística, calidad y finanzas: remoto, híbrido o presencial.
 
 ## Los números
