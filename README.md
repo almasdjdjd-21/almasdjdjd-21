@@ -17,7 +17,7 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 - 📋 Organizaba la información del área y gestionaba **documentación y registros**, con reportes en **Excel**.
 - 📊 En mis proyectos ordeno datos, los cuadro con controles y los resumo en **Excel y Power BI**.
 - 🎓 Estudios técnicos en Administración de Empresas en **SENATI**.
-- 💼 Busco trabajo en **administración y operaciones**, y crecer en logística, calidad y finanzas: remoto, híbrido o presencial.
+- 💼 Vengo del área de Calidad y ahora quiero explorar nuevas áreas, como **logística y contabilidad**: remoto, híbrido o presencial.
 
 ## Los números
 
