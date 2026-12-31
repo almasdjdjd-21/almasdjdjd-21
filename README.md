@@ -13,10 +13,11 @@
 
 Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacidad analítica y orientada a resultados. Tengo casi 3 años de experiencia en el **área de Calidad de Acuícola Chulliyachi** (Sechura, Piura): empecé como practicante y llegué a **asistente administrativo**.
 
-- 🗂️ Elaboraba **informes de actividades acuícolas**, informes para **OEFA** y reportes de **trazabilidad DERC**.
+- 📦 Controlaba el ingreso y la salida de materiales y registraba el **Kardex**.
+- 🗂️ Elaboraba **informes de actividades acuícolas**, informes de cumplimiento ambiental para **PRODUCE y OEFA** y reportes de **trazabilidad DERC**.
 - 📋 Organizaba la información del área y gestionaba **documentación y registros**, con reportes en **Excel**.
 - 📊 En mis proyectos ordeno datos, los cuadro con controles y los resumo en **Excel y Power BI**.
-- 🎓 Estudios técnicos en Administración de Empresas en **SENATI**.
+- 🎓 Estudios técnicos en Administración de Empresas en **SENATI** (mediados de 2022 – mediados de 2025).
 - 💼 Vengo del área de Calidad y ahora quiero explorar nuevas áreas, como **logística y contabilidad**: remoto, híbrido o presencial.
 
 ## Los números
@@ -96,8 +97,8 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 |---|---|---|
 | **Administración** | Informes, gestión documentaria, organización de información, data entry *(Trabajo)*; control de tareas y vencimientos *(04)* | Gestión de procesos |
 | **Operaciones** | Seguimiento de actividades, registro de operaciones *(Trabajo · 03 · 04)*, indicadores de producción *(04)* | Control operativo |
-| **Logística** | Kardex básico, entradas y salidas *(03 · 04)*, flujo de compras y stock mínimo *(04)* | Control de inventarios, registros de almacén |
-| **Calidad** | Trazabilidad DERC, control de registros, documentación, informes para OEFA *(Trabajo)* | — |
+| **Logística** | Kardex básico, entradas y salidas *(Trabajo · 03 · 04)*, flujo de compras y stock mínimo *(04)* | Control de inventarios, registros de almacén |
+| **Calidad** | Trazabilidad DERC, control de registros, documentación, informes para PRODUCE y OEFA *(Trabajo)* | — |
 | **Finanzas** | Análisis financiero e indicadores *(01)*, reportes financieros y control de costos *(03)*, presupuesto vs real *(04)* | Presupuestos |
 | **Tecnología** | Excel *(Trabajo · 01 · 02 · 03)*, Power BI *(01 · 02 · 03)*, Python *(01 · 02 · 03 · 04)*, HTML, CSS y JavaScript *(04)* | SQL, Google Sheets |
 
