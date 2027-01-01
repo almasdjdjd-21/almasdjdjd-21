@@ -20,9 +20,24 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 - 🎓 Estudios técnicos en Administración de Empresas en **SENATI** (mediados de 2022 – mediados de 2025).
 - 💼 Vengo del área de Calidad y ahora quiero explorar nuevas áreas, como **logística y contabilidad**: remoto, híbrido o presencial.
 
+## Lo que sé hacer
+
+| Administración | Calidad | Logística y operaciones | Contabilidad y finanzas |
+|---|---|---|---|
+| Gestión de procesos | Trazabilidad (DERC) | Kardex de entradas y salidas | Estados financieros |
+| Elaboración de informes | Control de registros | Flujo de compras | Análisis de ratios y márgenes |
+| Control de tareas y vencimientos | Expedientes para PRODUCE y OEFA | Control de inventarios y stock mínimo | Presupuesto vs. real |
+| Gestión documentaria y digitación | Seguimiento de actividades acuícolas | Indicadores de producción | Control de costos |
+
+## Mis herramientas
+
+<img src="assets/herramientas-v6.svg" width="100%" alt="Excel y Power BI en 3 de 4 proyectos, Python en 4 de 4, HTML, CSS y JavaScript (en desarrollo) en 1 de 4"/>
+
+**También uso:** SQL y Google Sheets · **En desarrollo:** HTML, CSS y JavaScript (base del proyecto 04)
+
 ## Los números
 
-<img src="assets/numeros-v5.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable con 9 de 9 controles OK, 3 tableros, 31 hojas de Excel, 5 fuentes oficiales"/>
+<img src="assets/numeros-v6.svg" width="100%" alt="2 proyectos con datos reales, 1 caso contable con 9 de 9 controles OK, 3 tableros, 32 hojas de Excel, 5 fuentes oficiales"/>
 
 ## Proyectos
 
@@ -91,26 +106,9 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 </tr>
 </table>
 
-## Lo que sé hacer y dónde lo apliqué
-
-| Área | Con evidencia | En desarrollo |
-|---|---|---|
-| **Administración** | Informes, gestión documentaria, organización de información, data entry *(Trabajo)*; control de tareas y vencimientos *(04)* | Gestión de procesos |
-| **Operaciones** | Seguimiento de actividades, registro de operaciones *(Trabajo · 03 · 04)*, indicadores de producción *(04)* | Control operativo |
-| **Logística** | Kardex básico, entradas y salidas *(Trabajo · 03 · 04)*, flujo de compras y stock mínimo *(04)* | Control de inventarios, registros de almacén |
-| **Calidad** | Trazabilidad DERC, control de registros, documentación, informes para PRODUCE y OEFA *(Trabajo)* | — |
-| **Finanzas** | Análisis financiero e indicadores *(01)*, reportes financieros y control de costos *(03)*, presupuesto vs real *(04)* | Presupuestos |
-| **Tecnología** | Excel *(Trabajo · 01 · 02 · 03)*, Power BI *(01 · 02 · 03)*, Python *(01 · 02 · 03 · 04)*, HTML, CSS y JavaScript *(04)* | SQL, Google Sheets |
-
-<sub>Trabajo = Acuícola Chulliyachi · 01 a 04 = mis proyectos</sub>
-
-## Mi caja de herramientas
-
-<img src="assets/herramientas-v5.svg" width="100%" alt="Excel y Power BI en 3 de 4 proyectos, Python en 4 de 4, HTML, CSS y JavaScript en 1 de 4"/>
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-EBC1FF?style=flat-square&labelColor=2C2E2A" alt="JavaScript"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
+<img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/SQL-EBC1FF?style=flat-square&labelColor=2C2E2A" alt="SQL"/> <img src="https://img.shields.io/badge/Google_Sheets-8ED462?style=flat-square&labelColor=2C2E2A" alt="Google Sheets"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
 
 <sub>¿Buscas apoyo para tu área de logística o contabilidad? <a href="https://emir-martinez.github.io/#contacto">Conversemos.</a></sub>
 
