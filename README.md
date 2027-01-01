@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://almasdjdjd-21.github.io"><img src="assets/portada-v7.svg" width="100%" alt="Emir Martinez Sanchez · Del registro al informe"/></a>
+<a href="https://emir-martinez.github.io"><img src="assets/portada-v7.svg" width="100%" alt="Emir Martinez Sanchez · Del registro al informe"/></a>
 
-<a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Portafolio-almasdjdjd--21.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
+<a href="https://emir-martinez.github.io"><img src="https://img.shields.io/badge/Portafolio-emir--martinez.github.io-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Portafolio"/></a>
 <a href="mailto:alonso.martsa@gmail.com"><img src="https://img.shields.io/badge/Correo-alonso.martsa@gmail.com-F5E211?style=for-the-badge&labelColor=2C2E2A" alt="Correo"/></a>
 <a href="https://wa.me/51908582056"><img src="https://img.shields.io/badge/WhatsApp-+51_908_582_056-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="WhatsApp"/></a>
-<a href="https://almasdjdjd-21.github.io/descargas/CV_Emir_Martinez_Sanchez.pdf"><img src="https://img.shields.io/badge/CV-Ver_CV-FF705D?style=for-the-badge&labelColor=2C2E2A" alt="CV"/></a>
+<a href="https://emir-martinez.github.io/descargas/CV_Emir_Martinez_Sanchez.pdf"><img src="https://img.shields.io/badge/CV-Ver_CV-FF705D?style=for-the-badge&labelColor=2C2E2A" alt="CV"/></a>
 
 </div>
 
@@ -36,7 +36,7 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 **Hallazgo:** de cada sol vendido, Backus gana 39,8 céntimos y Alicorp, 3,9. Gloria tarda 87 días en vender su inventario; Alicorp, 64.<br/>
 **Para qué le sirve a una empresa:** comparar márgenes y costos con la competencia antes de fijar precios o negociar con proveedores.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Analisis_Financiero_Consumo_Masivo.xlsx)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiMTBiMTlkNjUtNTI1NS00YmQ5LWIwYzMtYzc5MThlMTc3ZWE1IiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9&pageName=ReportSection01) · [Ver en mi web](https://emir-martinez.github.io/#proyectos) · [Descargar el Excel](https://emir-martinez.github.io/descargas/Analisis_Financiero_Consumo_Masivo.xlsx)
 </td>
 <td width="50%" valign="top">
 <a href="https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9"><img src="assets/tablero-02-v2.png" alt="Tablero del proyecto 02"/></a>
@@ -46,7 +46,7 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 **Hallazgo:** la canasta pasó de 91 a 29 horas de trabajo con sueldo mínimo (1991 → 2025), pero subió 30 % entre 2019 y 2022.<br/>
 **Para qué le sirve a una empresa:** anticipar alzas de precios de alimentos e insumos para planificar compras y presupuestos.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Linea_de_Tiempo_Economia_Peru.xlsx)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiYTlhMmU0NjMtNDUyMi00MzlmLTg2ZDQtNjg4N2VjODUzOTYwIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver en mi web](https://emir-martinez.github.io/#proyectos) · [Descargar el Excel](https://emir-martinez.github.io/descargas/Linea_de_Tiempo_Economia_Peru.xlsx)
 </td>
 </tr>
 <tr>
@@ -58,17 +58,17 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 **Hallazgo:** los 9 controles cuadran. Vendió S/ 36 867 con 12,6 % de margen bruto, pero el alza del proveedor le costó S/ 259: los gastos superaron al margen y el mes cerró en −S/ 229.<br/>
 **Para qué le sirve a una empresa:** cerrar el mes con registros que cuadran y detectar a tiempo cuándo el costo de compra se come el margen.
 
-[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/almasdjdjd-21/ciclo-contable-pyme) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos) · [Descargar el Excel](https://almasdjdjd-21.github.io/descargas/Ciclo_Contable_Pyme_Enero_2026.xlsx)
+[Ver tablero](https://app.powerbi.com/view?r=eyJrIjoiZDM5MGMyMjEtZjdlNi00YTU0LWEzYzUtMjgyZTdlZGU2M2FmIiwidCI6ImI0YTQwNTQ1LTc3NzktNGIzOC1hZmY3LTFmMTczOGY4MDg0MCIsImMiOjR9) · [Ver el código](https://github.com/emir-martinez/ciclo-contable-pyme) · [Ver en mi web](https://emir-martinez.github.io/#proyectos) · [Descargar el Excel](https://emir-martinez.github.io/descargas/Ciclo_Contable_Pyme_Enero_2026.xlsx)
 </td>
 <td width="50%" valign="top">
-<a href="https://almasdjdjd-21.github.io/proyectos/sistema-gestion/"><img src="assets/sistema-04.png" alt="Panel del sistema de gestión del proyecto 04"/></a>
+<a href="https://emir-martinez.github.io/proyectos/sistema-gestion/"><img src="assets/sistema-04.png" alt="Panel del sistema de gestión del proyecto 04"/></a>
 
 **04 · Sistema de gestión administrativa y operativa** · `Simulación · empresa ficticia`<br/>
 ¿Cómo ordenar en un solo lugar las tareas, compras, almacén, producción y gastos de una empresa? Construí un sistema web con 8 módulos para una agroindustria de mango de Piura (ficticia): tareas con responsable, compras de la solicitud a la recepción, kárdex con stock mínimo, producción que descuenta insumos por receta y reportes en Excel o PDF.<br/>
 **Hallazgo:** la empresa ganó S/ 9 777 en el trimestre, pero usó el 103,5 % del presupuesto de gastos; solo el 66,7 % de las tareas se cerró a tiempo. 61 de 61 cifras comprobadas.<br/>
 **Para qué le sirve a una empresa:** que cada pendiente tenga dueño y fecha, y que una compra recibida se vea a la vez en almacén y en finanzas.
 
-[Abrir el sistema](https://almasdjdjd-21.github.io/proyectos/sistema-gestion/) · [Ver el código](https://github.com/almasdjdjd-21/sistema-gestion-administrativa) · [Ver en mi web](https://almasdjdjd-21.github.io/#proyectos)
+[Abrir el sistema](https://emir-martinez.github.io/proyectos/sistema-gestion/) · [Ver el código](https://github.com/emir-martinez/sistema-gestion-administrativa) · [Ver en mi web](https://emir-martinez.github.io/#proyectos)
 </td>
 </tr>
 <tr>
@@ -86,7 +86,7 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 
 <br/>
 
-<a href="https://almasdjdjd-21.github.io"><img src="https://img.shields.io/badge/Ver_todo_en_mi_portafolio-→-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Ver portafolio"/></a>
+<a href="https://emir-martinez.github.io"><img src="https://img.shields.io/badge/Ver_todo_en_mi_portafolio-→-8ED462?style=for-the-badge&labelColor=2C2E2A" alt="Ver portafolio"/></a>
 </td>
 </tr>
 </table>
@@ -112,6 +112,6 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 
 <img src="https://img.shields.io/badge/Excel-8ED462?style=flat-square&labelColor=2C2E2A" alt="Excel"/> <img src="https://img.shields.io/badge/Power_BI-F5E211?style=flat-square&labelColor=2C2E2A" alt="Power BI"/> <img src="https://img.shields.io/badge/Python-2BA0FF?style=flat-square&labelColor=2C2E2A" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-EBC1FF?style=flat-square&labelColor=2C2E2A" alt="JavaScript"/> <img src="https://img.shields.io/badge/Estados_financieros-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Estados financieros"/> <img src="https://img.shields.io/badge/Operaciones-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Operaciones"/> <img src="https://img.shields.io/badge/Calidad-F5F1E4?style=flat-square&labelColor=2C2E2A" alt="Calidad"/>
 
-<sub>¿Buscas apoyo para tu área de logística o contabilidad? <a href="https://almasdjdjd-21.github.io/#contacto">Conversemos.</a></sub>
+<sub>¿Buscas apoyo para tu área de logística o contabilidad? <a href="https://emir-martinez.github.io/#contacto">Conversemos.</a></sub>
 
 </div>
