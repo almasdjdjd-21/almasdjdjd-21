@@ -31,9 +31,9 @@ Soy **Emir Martinez Sanchez**, una persona organizada y responsable, con capacid
 
 ## Mis herramientas
 
-<img src="assets/herramientas-v6.svg" width="100%" alt="Excel y Power BI en 3 de 4 proyectos, Python en 4 de 4, HTML, CSS y JavaScript (en desarrollo) en 1 de 4"/>
+<img src="assets/herramientas-v7.svg" width="100%" alt="Excel y Power BI en 3 de 4 proyectos, Python en 4 de 4, HTML, CSS y JavaScript (conocimientos básicos) en 1 de 4"/>
 
-**También uso:** SQL y Google Sheets · **En desarrollo:** HTML, CSS y JavaScript (base del proyecto 04)
+**También uso:** SQL y Google Sheets · **Conocimientos básicos:** HTML, CSS y JavaScript (base del proyecto 04)
 
 ## Los números
 
